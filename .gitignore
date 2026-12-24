@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# MLflow
+mlflow.db
+mlruns/
+
+# Dataset archive
+data/archive (1).zip
+
+# Trained model
+*.pkl
