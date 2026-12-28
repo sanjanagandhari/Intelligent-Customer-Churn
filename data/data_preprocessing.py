@@ -63,6 +63,13 @@ print("\nFinal dataset shape:", df.shape)
 # Separate features and target
 X = df.drop("Churn_Yes", axis=1)
 y = df["Churn_Yes"]
+# Save feature columns for API prediction
+import json
+
+with open("model_columns.json", "w") as file:
+    json.dump(X.columns.tolist(), file)
+
+print("Model feature columns saved successfully!")
 # Display shapes
 print("\nFeatures shape:", X.shape)
 print("Target shape:", y.shape)
